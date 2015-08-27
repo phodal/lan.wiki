@@ -25,11 +25,7 @@ service iptables stop
 chkconfig iptables off  
 service iptables status  
 
-3. tar zxvf mongodb-linux-i686-3.0.5.gz
-4. mv mongodb-linux-i686-3.0.5  /usr/local/mongodb
-5. mkdir  -p  /data/mongodb/mongodb_data/
-6. mkdir  -p  /data/mongodb/mongodb_log/ 
-7. /usr/local/mongodb/bin/mongod --port 27017 --fork --dbpath=/data/mongodb/mongodb_data/ --logpath=/data/mongodb/mongodb_log/mongodb.log --logappend
+3. /etc/init.d/mongod  
 
 ## Install sqlite3
 
