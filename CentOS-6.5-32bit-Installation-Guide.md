@@ -13,9 +13,9 @@ SELINUX=disabled
 :wq!  
 setenforce 0  
 if it not work, please try code below:
-service iptables stop 
-chkconfig iptables off
-service iptables status
+service iptables stop  
+chkconfig iptables off  
+service iptables status  
 
 3. tar zxvf mongodb-linux-i686-3.0.5.gz
 4. mv mongodb-linux-i686-3.0.5  /usr/local/mongodb
