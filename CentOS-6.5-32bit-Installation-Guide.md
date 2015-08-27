@@ -34,5 +34,6 @@ gpgcheck=0
 1. git clone https://github.com/phodal/lan.git
 2. cd lan
 3. npm install
-4. npm install sequelize-cli
-5. npm start
+4. npm -g install sequelize-cli
+5. sequelize db:migrate
+6. npm start
