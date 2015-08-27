@@ -7,8 +7,8 @@ why CentOS 6.5, not 7.0. Because I hope I can build a Environment with the least
 1. Download mongodb-linux-i686-3.0.5.gz for the 32bit linux system
 2. Shutdown SELINUX
 vi /etc/selinux/config  
-#SELINUX=enforcing  
-#SELINUXTYPE=targeted  
+\#SELINUX=enforcing  
+\#SELINUXTYPE=targeted  
 SELINUX=disabled  
 :wq!  
 setenforce 0  
