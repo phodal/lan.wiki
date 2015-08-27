@@ -6,14 +6,12 @@ why CentOS 6.5, not 7.0. Because I hope I can build a Environment with the least
 
 1. Install MongoDB  
 vi /etc/yum.repos.d/10gen.repo  
-  
 [10gen]  
 name=10gen Repository  
 baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/i686  
 gpgcheck=0  
 :wq  
- 
-yum info mongo-10gen-server  
+yum install mongo-10gen-server  
 
 2. Shutdown SELINUX
 vi /etc/selinux/config  
