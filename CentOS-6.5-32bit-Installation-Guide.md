@@ -12,7 +12,7 @@ vi /etc/selinux/config
 SELINUX=disabled  
 :wq!  
 setenforce 0  
-if it not work, please try code below:
+if it not work, please try code below:  
 service iptables stop  
 chkconfig iptables off  
 service iptables status  
