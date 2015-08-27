@@ -34,10 +34,7 @@ service iptables status
 
 ## Install node.js
 
-1. download node-v0.12.7-linux-x86.tar.gz for 32bit os
-2. tar zxvf node-v0.12.7-linux-x86.tar.gz
-3. mv node-v0.12.7-linux-x86.tar  /usr/local/nodejs
-4. export PATH=$PATH:/usr/local/nodejs/bin/
+1. yum install nodejs
 
 ## Install lan
 
