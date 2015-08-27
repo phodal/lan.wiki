@@ -34,7 +34,8 @@ service iptables status
 
 ## Install node.js
 
-1. yum install nodejs
+1. yum install nodejs  
+2. yum install npm
 
 ## Install lan
 
