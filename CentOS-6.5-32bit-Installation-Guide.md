@@ -39,8 +39,6 @@ service iptables status
 
 ## Install lan
 
-1. download lan-master.zip via  https://codeload.github.com/phodal/lan/zip/master
-2. yum install unzip 
-3. unzip lan-master.zip
-4. cd lan-master
-5. npm install
+1. git clone https://github.com/phodal/lan.git
+2. cd lan
+2. npm install
