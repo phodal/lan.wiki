@@ -2,29 +2,21 @@
 
 why CentOS 6.5, not 7.0. Because I hope I can build a Environment with the least cost. I choose the CentOS 6.5 which can work perfectly in a 512MB RAM computer.
 
+## Shutdown SELINUX
+
+service iptables stop  
+chkconfig iptables off  
+service iptables status  
+
 ## Install  MongoDB
 
-1. Install MongoDB  
-vi /etc/yum.repos.d/10gen.repo  
+1. vi /etc/yum.repos.d/10gen.repo  
 [10gen]  
 name=10gen Repository  
 baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/i686  
 gpgcheck=0  
 :wq  
-yum install mongo-10gen-server  
-
-2. Shutdown SELINUX
-vi /etc/selinux/config  
-\#SELINUX=enforcing  
-\#SELINUXTYPE=targeted  
-SELINUX=disabled  
-:wq!  
-setenforce 0  
-if it not work, please try code below:  
-service iptables stop  
-chkconfig iptables off  
-service iptables status  
-
+2. yum install mongo-10gen-server  
 3. /etc/init.d/mongod  
 
 ## Install sqlite3
